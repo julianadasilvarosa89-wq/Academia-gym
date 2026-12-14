@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f0f0f0;
+}
+
+.topo {
+  background: #1e3a5f;
+  color: white;
+  padding: 15px 20px;
+}
+
+.topo p {
+  margin: 5px 0 0 0;
+  font-size: 13px;
+}
+
+.layout {
+  display: flex;
+}
+
+.menu {
+  width: 200px;
+  background: white;
+  padding: 15px;
+  min-height: 100vh;
+  border-right: 1px solid #ccc;
+}
+
+.menu button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: #1e3a5f;
+  color: white;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+}
+
+.conteudo {
+  padding: 20px;
+  flex: 1;
+}
+
+.conteudo input {
+  padding: 8px;
+  width: 100%;
+  border: 1px solid #ccc;
+}
+
+.conteudo button {
+  padding: 8px 15px;
+  background: #1e3a5f;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.caixa-form {
+  background: white;
+  padding: 20px;
+  border: 1px solid #ccc;
+  max-width: 600px;
+}
+
+.tabela {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+}
+
+.tabela th {
+  background: #1e3a5f;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+.tabela td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.tabela tr {
+  cursor: pointer;
+}
+
+.btn-vermelho {
+  background: #c0392b !important;
+}
